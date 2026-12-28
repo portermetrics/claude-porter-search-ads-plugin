@@ -49,11 +49,11 @@ Adding one forces that row granularity.
 | `google_ads_year` | `YYYY`. |
 | `google_ads_day_of_week` | `MONDAY`/`TUESDAY`/… |
 | `google_ads_day_of_month` | `1`..`31`. |
-| `google_ads_month` | `YYYYMM`. |
+| `google_ads_month` | Month. For several months use `google_ads_year_month`. |
 
 String comparison is chronological for `date`, `year_month`,
-`year_quarter` and `year`. For multi-month comparisons prefer
-`year_month` over `month` to avoid year-boundary collisions.
+`year_quarter` and `year`. For multi-month comparisons use
+`year_month`.
 
 ### Breakdowns — one dimension at a time
 

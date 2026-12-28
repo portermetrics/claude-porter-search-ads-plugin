@@ -18,7 +18,7 @@ Names work with or without the `google_ads_` prefix. For anything else, search `
 | spend, cost | `cost_micros` - already in the account currency: do not divide by a million |
 | conversions | `conversions` - `all_conversions` also counts secondary actions: say which one you used |
 | cost per conversion, CPA | `cost_per_conversion` |
-| ROAS | `conversions_value` - divide it by `cost_micros` |
+| ROAS | `conversion_value_per_cost` - for a total of several rows, sum `conversions_value` and divide it by the sum of `cost_micros` |
 | why ads do not show more | `search_impression_share` - with `search_budget_lost_impression_share` and `search_rank_lost_impression_share` |
 | what people typed | `search_term` - not the same as `keyword_info_text`, the keyword you bid on |
 | campaign, ad group | `campaign_name` - `ad_group_name` for ad groups |
