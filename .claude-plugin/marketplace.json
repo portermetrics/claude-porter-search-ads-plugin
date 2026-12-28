@@ -1,0 +1,28 @@
+{
+  "name": "porter-search-ads",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-search-ads",
+      "displayName": "Search Ads by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Audit Google Ads search campaigns for wasted PPC spend. Find search terms that cost money without conversions and suggest negative keywords for review.",
+      "category": "marketing",
+      "tags": [
+        "search-ads",
+        "google-ads",
+        "paid-search",
+        "ppc",
+        "sem",
+        "search-terms"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-search-ads-plugin"
+    }
+  ]
+}
