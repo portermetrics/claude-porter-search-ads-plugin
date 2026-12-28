@@ -22,7 +22,8 @@
         "search-terms"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-search-ads-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-search-ads-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
