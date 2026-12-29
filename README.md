@@ -16,6 +16,7 @@ Paid search without the waste. Claude reviews search terms, keywords and bids on
 
 - **Commands:** `connect`, `performance`, `audit`, `report`, `export`, `search-terms` and `compare-engines`.
 - **Skills:** google ads reporting, google ads audit, google ads search terms, google ads campaign management, microsoft ads reporting, microsoft ads audit, microsoft ads campaign management and search ads comparison, and Porter setup with blends, exports and reports.
+- **From Porter's skill gallery:** `search-terms-audit`, `google-ads-ad-relevance-audit`, `google-ads-results-scraper`, `ad-landing-page-outline-builder`, `landing-page-hero-section-writer`.
 - **Agents:** an analyst and a change reviewer. Neither of them changes anything.
 
 ## What it can do in your account
@@ -36,7 +37,7 @@ Claude asks before publishing, spending or deleting. You can keep approval on fo
 
 ## Data
 
-Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin runs no code on your computer and has no hooks. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
+Your questions go to Porter's server, and Porter queries the platform to answer them. The plugin installs no programs on your computer and has no hooks. To upload a file, Claude runs one short upload step that sends it to Porter or its file storage, and only for a file you choose. See the [privacy policy](https://portermetrics.com/en/privacy-policy/) and the [terms](https://portermetrics.com/en/tos/).
 
 ## Get started
 
