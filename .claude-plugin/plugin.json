@@ -1,7 +1,7 @@
 {
   "name": "porter-search-ads",
   "displayName": "Search Ads by Porter Metrics",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "license": "LicenseRef-Proprietary",
   "description": "Audit Google Ads search campaigns for wasted PPC spend. Find search terms that cost money without conversions and suggest negative keywords for review.",
   "author": {
