@@ -410,7 +410,7 @@ Porter Metrics MCP tools. Actions run through `execute_action`, or `read_action`
 | Ads | `query_data` | metrics `google_ads_cost_micros`, `google_ads_clicks`, `google_ads_conversions`; dimensions `google_ads_campaign_name`, `google_ads_ad_group_name`, `google_ads_ad_group_ad_ad_id`, `google_ads_ad_group_ad_ad_responsive_search_ad_headlines`, `google_ads_ad_group_ad_ad_responsive_search_ad_descriptions`, `google_ads_ad_group_ad_ad_final_urls`; same filter and order |
 | Dates | `date_range` on every query | a preset, or `from` and `to` |
 | Cost | `google_ads_cost_micros` | read as returned: Porter already converts it to the account currency |
-| Pages | `web_scraping.firecrawl_scrape` | `url` the final URL · `formats` markdown · `onlyMainContent` true · `waitFor` 3500 · `excludeTags` img, picture, svg · `objective` (one line on what you need) |
+| Pages | `web_scraping.firecrawl_scrape` | `url` the final URL · `formats` markdown · `onlyMainContent` true · `waitFor` 3500 · `excludeTags` the image and picture tags · `objective` (one line on what you need) |
 | Offer check | `web_scraping.firecrawl_scrape` | `url` the final URL · `onlyMainContent` false · `formats` query, asking whether the page mentions the ad's offer, deadline or product word, banners included |
 | Redirects | Scrape metadata | read the page's final URL and join the ad to that page |
 | Dashboard | `draft_report_spec`, `prepare_upload` with purpose `report_source`, `publish_report_spec` | as set in [Build the dashboard](#build-the-dashboard) |

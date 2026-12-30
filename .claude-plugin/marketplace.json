@@ -10,7 +10,7 @@
       "name": "porter-search-ads",
       "displayName": "Search Ads by Porter Metrics",
       "source": "./",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "description": "Audit Google Ads search campaigns for wasted PPC spend. Find search terms that cost money without conversions and suggest negative keywords for review.",
       "category": "marketing",
       "tags": [
